@@ -45,3 +45,6 @@
 [submodule "luci-app-bandix"]
 	path = luci-app-bandix
 	url = https://github.com/timsaya/luci-app-bandix.git
+[submodule "luci-theme-maofan"]
+	path = luci-theme-maofan
+	url = https://github.com/huladabang/luci-theme-maofan.git
