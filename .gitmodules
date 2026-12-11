@@ -1,8 +1,3 @@
-[submodule "openclash"]
-	path = openclash
-	url = https://github.com/vernesong/OpenClash.git
-	branch = dev
-	shallow = true
 [submodule "luci-app-mosdns"]
 	path = luci-app-mosdns
 	url = https://github.com/sbwml/luci-app-mosdns.git
@@ -48,3 +43,8 @@
 [submodule "luci-theme-maofan"]
 	path = luci-theme-maofan
 	url = https://github.com/huladabang/luci-theme-maofan.git
+[submodule "openclash"]
+	path = openclash
+	url = https://github.com/vernesong/OpenClash.git
+	branch = dev
+	shallow = true
