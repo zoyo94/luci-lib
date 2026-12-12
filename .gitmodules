@@ -48,3 +48,6 @@
 	url = https://github.com/vernesong/OpenClash.git
 	branch = dev
 	shallow = true
+[submodule "luci-app-openlist2"]
+	path = luci-app-openlist2
+	url = https://github.com/sbwml/luci-app-openlist2.git

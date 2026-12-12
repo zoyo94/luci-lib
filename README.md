@@ -18,6 +18,7 @@ git submodule add -f --depth 1 https://github.com/lisaac/luci-lib-docker.git luc
 git submodule add -f --depth 1 https://github.com/timsaya/luci-app-bandix.git luci-app-bandix
 git submodule add -f --depth 1 https://github.com/timsaya/openwrt-bandix.git openwrt-bandix
 git submodule add -f --depth 1 https://github.com/huladabang/luci-theme-maofan.git luci-theme-maofan
+git submodule add -f --depth 1 https://github.com/sbwml/luci-app-openlist2.git luci-app-openlist2
 ```
 #  添加子模块（不指定分支）
 
