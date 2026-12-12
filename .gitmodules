@@ -51,3 +51,6 @@
 [submodule "luci-app-openlist2"]
 	path = luci-app-openlist2
 	url = https://github.com/sbwml/luci-app-openlist2.git
+[submodule "luci-app-uugamebooster"]
+	path = luci-app-uugamebooster
+	url = https://github.com/lmq8267/luci-app-uugamebooster.git
