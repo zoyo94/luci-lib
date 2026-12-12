@@ -54,3 +54,6 @@
 [submodule "luci-app-uugamebooster"]
 	path = luci-app-uugamebooster
 	url = https://github.com/lmq8267/luci-app-uugamebooster.git
+[submodule "OpenWrt-nikki"]
+	path = OpenWrt-nikki
+	url = https://github.com/nikkinikki-org/OpenWrt-nikki.git
